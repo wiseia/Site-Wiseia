@@ -21,7 +21,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="WISEIA Ciclo: chega de ativos perdidos e serviços sem cobrança.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="ciclo.css?v=7">
+  <link rel="stylesheet" href="ciclo.css?v=8">
 </head>
 <body>
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -44,6 +44,7 @@
         <div class="actions">
           <a class="button button-primary" href="#contato">Solicitar demonstração <span aria-hidden="true">↗</span></a>
           <a class="panel-link" href="../assets/raw_files/wiseia-ciclo-painel-operacional.png?v=2" data-open-panel aria-haspopup="dialog" aria-controls="panel-dialog">Ampliar painel <span aria-hidden="true">↗</span></a>
+          <a class="panel-link" href="#video">Assistir em 1 minuto <span aria-hidden="true">↓</span></a>
         </div>
         <p class="hermes">Com o <strong>Agente</strong>, sua equipe consulta informações e prepara ações pelo Telegram, com confirmação antes de gravar e acesso conforme suas permissões.</p>
       </div>
@@ -266,6 +267,19 @@
           <p class="confirmation"><span aria-hidden="true">◷</span> Aguardando confirmação</p>
         </aside>
         </div>
+      </div>
+    </section>
+    <section class="video-section" id="video" aria-labelledby="video-title">
+      <div class="wrap video-layout">
+        <div class="video-copy">
+          <p class="eyebrow"><span aria-hidden="true"></span>O CICLO EM 1 MINUTO</p>
+          <h2 id="video-title">Veja como o Ciclo funciona, <span>sem precisar ler nada.</span></h2>
+          <p class="video-description">Da coleta com prova ao faturamento, com o Agente no Telegram. Exemplo ilustrativo, com dados fictícios.</p>
+          <a class="button button-outline" href="https://youtu.be/WJKTaBwpWuE" data-open-video aria-haspopup="dialog" aria-controls="video-dialog" target="_blank" rel="noopener">Demonstração completa · 2 min 21 <span aria-hidden="true">↗</span></a>
+        </div>
+        <figure class="video-frame">
+          <video src="assets/wiseia-ciclo-apresentacao-60s.mp4" poster="assets/wiseia-ciclo-apresentacao-poster.jpg" controls playsinline preload="none" width="1920" height="1080" aria-label="Vídeo de 1 minuto: o WISEIA Ciclo reúne comercial, operação e ativos, com o Agente de IA no Telegram, coleta com prova e controle de cada caçamba."></video>
+        </figure>
       </div>
     </section>
     <section class="cycle-section" aria-labelledby="cycle-title">
@@ -542,8 +556,15 @@
       <img src="assets/wiseia-ciclo-apoio-financeiro.png?v=2" alt="Tela completa de contas a pagar e a receber com totais e lançamentos." width="1766" height="938" loading="lazy">
     </div>
   </dialog>
-  <script src="ciclo.js?v=7" defer></script>
-  <script src="ciclo-extra.js?v=7" defer></script>
+  <dialog id="video-dialog" aria-labelledby="video-dialog-title">
+    <div class="dialog-header">
+      <h2 id="video-dialog-title">WISEIA Ciclo · Demonstração completa · Exemplo ilustrativo</h2>
+      <button type="button" class="dialog-close" autofocus>Fechar <span aria-hidden="true">×</span></button>
+    </div>
+    <div class="video-embed" data-video-embed="WJKTaBwpWuE"></div>
+  </dialog>
+  <script src="ciclo.js?v=8" defer></script>
+  <script src="ciclo-extra.js?v=8" defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6eb1d3464fc44dba87d9fbd7f056f14d"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

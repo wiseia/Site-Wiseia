@@ -360,3 +360,15 @@ dialog{width:min(1500px,96vw);max-height:92dvh;padding:0;border:1px solid var(--
 @media(max-width:900px){.trust-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.cycle-notes>div{grid-template-columns:1fr;gap:4px}.agent-brief{grid-template-columns:72px minmax(0,1fr);gap:12px}.agent-brief img{width:72px;height:72px}.trust-list{gap:14px 12px}.trust-list li{font-size:12px;gap:9px}.trust-list svg{width:30px;height:30px;padding:6px}}
 @media(prefers-reduced-motion:reduce){.cycle-shot:hover,.agent-brief:hover{translate:none}}
+
+/* Vídeo de apresentação (1 min) e demonstração completa (YouTube, carregada só ao clicar) */
+.video-section{padding:84px 0;border-top:1px solid var(--line);background:#fff}
+.video-layout{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);gap:64px;align-items:center}
+.video-copy h2{font:500 clamp(30px,3vw,46px)/1.1 Inter,Arial,sans-serif;letter-spacing:-.06em}
+.video-copy h2 span{display:block;color:var(--green)}
+.video-description{font-size:15px;line-height:1.8;color:var(--muted);max-width:440px;margin:22px 0 28px}
+.video-frame{margin:0;border:1px solid var(--line);background:#000;aspect-ratio:16/9;box-shadow:0 3px 8px #1c1c1c03,0 24px 48px -16px #1c1c1c2e}
+.video-frame video{display:block;width:100%;height:100%}
+.video-embed{aspect-ratio:16/9;background:#000}
+.video-embed iframe{display:block;width:100%;height:100%;border:0}
+@media (max-width:900px){.video-section{padding:56px 0}.video-layout{grid-template-columns:minmax(0,1fr);gap:32px}}

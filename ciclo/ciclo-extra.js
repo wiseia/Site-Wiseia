@@ -136,3 +136,32 @@
     } finally { button.disabled = false; }
   });
 })();
+
+/* Demonstração completa no YouTube: o iframe só é criado ao clicar (sem carregar terceiros antes)
+   e é removido ao fechar, o que interrompe a reprodução. Sem JS, o botão abre o vídeo no YouTube. */
+(() => {
+  'use strict';
+  const dialog = document.getElementById('video-dialog');
+  const embed = dialog?.querySelector('[data-video-embed]');
+  const opener = document.querySelector('[data-open-video]');
+  if (!dialog || !embed || !opener || typeof dialog.showModal !== 'function') return;
+  opener.removeAttribute('target');
+  opener.addEventListener('click', (event) => {
+    event.preventDefault();
+    document.querySelector('.video-frame video')?.pause();
+    const frame = document.createElement('iframe');
+    frame.src = 'https://www.youtube-nocookie.com/embed/' + embed.dataset.videoEmbed + '?autoplay=1&rel=0';
+    frame.title = 'WISEIA Ciclo · Demonstração completa';
+    frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    frame.allowFullscreen = true;
+    embed.replaceChildren(frame);
+    dialog.showModal();
+    document.body.classList.add('panel-is-open');
+  });
+  dialog.querySelector('.dialog-close').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('close', () => {
+    embed.replaceChildren();
+    document.body.classList.remove('panel-is-open');
+    opener.focus({preventScroll: true});
+  });
+})();
