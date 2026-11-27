@@ -116,7 +116,7 @@
       const button = this.form.querySelector('button[type="submit"]');
       const payload = {
         access_key: this.form.dataset.key,
-        subject: `WISEIA Med — Turma de fundadores — ${get('nome')}`,
+        subject: `WISEIA Med — Quero entrar — ${get('nome')}`,
         from_name: 'Site WISEIA Med',
         replyto: get('email'),
         Nome: get('nome'),
@@ -231,6 +231,21 @@
     },
   };
 
+  /* Botões "Assinar": levam a med.wiseia.com.br/assinar preservando o ?cupom= da página. */
+  const Assinar = {
+    init() {
+      const cupom = new URLSearchParams(location.search).get('cupom');
+      if (!cupom) return;
+      const clean = cupom.replace(/[^\w-]/g, '').slice(0, 40);
+      if (!clean) return;
+      document.querySelectorAll('a[data-assinar]').forEach((a) => {
+        const u = new URL(a.href);
+        u.searchParams.set('cupom', clean);
+        a.href = u.href;
+      });
+    },
+  };
+
   const Year = {
     init() {
       const y = String(new Date().getFullYear());
@@ -243,6 +258,7 @@
     OpenDetails.init();
     LeadForm.init();
     Waitlist.init();
+    Assinar.init();
     Year.init();
   };
 
