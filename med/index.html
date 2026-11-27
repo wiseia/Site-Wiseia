@@ -267,7 +267,7 @@
           <h2 class="bar-title" id="planos-title">Escolha o plano do seu ritmo de plantão.</h2>
           <a class="trial trial-lg" href="#entrar" data-focus-nome><strong>Você tem 7 dias para desistir,</strong> com devolução integral. <span aria-hidden="true">→</span></a>
         </header>
-        <!-- Lançamento 17/11: planos com preços à mostra. A lista de espera ("Em breve") fica escondida mais abaixo; para voltar ao pré-lançamento, esconda este bloco e mostre a lista. -->
+        <!-- Assinatura aberta: planos com preços à mostra. -->
         <div class="plans-hidden">
         <p class="plans-note">Assine em poucos minutos, direto pelo site.<br>O agente funciona pelo Telegram, no celular ou no computador. É preciso ter o app instalado (gratuito).</p>
         <div class="plans">
@@ -275,50 +275,22 @@
             <div class="plan-head"><h3>Básico</h3></div>
             <p class="plan-price"><strong>R$ 97,90</strong><span>/mês</span><small>120 horas de plantão por mês. Somente mensal.</small><small>Franquia mensal de IA incluída, mostrada em %.</small></p>
             <ul><li>Plantões e agenda de plantões</li><li>Fichas por voz</li><li>PDFs</li><li>Fechamento do mês por hospital</li><li>Passagem de plantão</li><li>Pasta do Contador</li><li>Lembretes</li><li>Acervo de documentos</li></ul>
-            <a class="button button-outline" href="https://med.wiseia.com.br/assinar" data-assinar>Assinar Básico <span aria-hidden="true">↗</span></a>
+            <a class="button button-outline" href="https://med.wiseia.com.br/assinar?plano=basico" data-assinar>Assinar Básico <span aria-hidden="true">↗</span></a>
           </article>
           <article class="plan plan--featured" data-reveal>
             <div class="plan-head"><h3>Intermediário</h3><span class="badge badge-green">Mais escolhido</span></div>
             <p class="plan-price"><strong>R$ 167,90</strong><span>/mês</span><small>180 horas de plantão por mês.</small><small>Anual: R$ 1.679,00 (10 mensalidades por 12 meses de acesso, 2 meses grátis).</small><small>Franquia mensal de IA incluída, mostrada em %.</small></p>
             <ul><li>Tudo do Básico</li><li>Fotos de evolução</li><li>Faturamento por período e adicionais</li><li>Ranking dos hospitais</li><li>Projeção do mês</li><li>Protocolos</li><li>Documentos com validade</li></ul>
-            <a class="button button-primary" href="https://med.wiseia.com.br/assinar" data-assinar>Assinar Intermediário <span aria-hidden="true">↗</span></a>
+            <a class="button button-primary" href="https://med.wiseia.com.br/assinar?plano=intermediario" data-assinar>Assinar Intermediário <span aria-hidden="true">↗</span></a>
           </article>
           <article class="plan" data-reveal>
             <div class="plan-head"><h3>Completo</h3></div>
             <p class="plan-price"><strong>R$ 247,90</strong><span>/mês</span><small>240 horas de plantão por mês.</small><small>Anual: R$ 2.479,00 (10 mensalidades por 12 meses de acesso, 2 meses grátis).</small><small>Franquia mensal de IA incluída, mostrada em %.</small></p>
             <ul><li>Tudo do Intermediário</li><li>Conferência do pagamento</li><li>Escala por foto</li><li>Modelos de ditado</li><li>Google Drive</li></ul>
-            <a class="button button-outline" href="https://med.wiseia.com.br/assinar" data-assinar>Assinar Completo <span aria-hidden="true">↗</span></a>
+            <a class="button button-outline" href="https://med.wiseia.com.br/assinar?plano=completo" data-assinar>Assinar Completo <span aria-hidden="true">↗</span></a>
           </article>
         </div>
         <p class="plans-note">Cada plano tem uma franquia mensal de IA, mostrada em % no portal. Ao passar da franquia, o uso extra só acontece se você autorizar, com o limite que escolher. Pix Automático, cartão ou boleto. Sem fidelidade.</p>
-        </div>
-
-        <div class="waitlist" id="lista-espera" data-waitlist data-reveal hidden>
-          <p class="plan-price"><strong>Em breve</strong></p>
-          <p class="plans-note">Os planos e valores serão divulgados no lançamento. Entre na lista de espera e avisamos você primeiro. Você tem 7 dias para desistir, com devolução integral.</p>
-          <form class="form" data-key="c107f0f9-f183-4b1e-8f8e-6a01b3426666" novalidate>
-            <div class="form-row">
-              <label class="field"><span class="field-label">Nome</span><input type="text" name="nome" autocomplete="name" required></label>
-              <label class="field"><span class="field-label">E-mail</span><input type="email" name="email" autocomplete="email" required></label>
-            </div>
-            <div class="form-row">
-              <label class="field"><span class="field-label">Celular</span><input type="tel" name="celular" inputmode="tel" autocomplete="tel" placeholder="(11) 90000-0000" required></label>
-              <label class="field"><span class="field-label">Especialidade</span><input type="text" name="especialidade" autocomplete="off" required></label>
-            </div>
-            <label class="consent">
-              <input type="checkbox" name="aceite" value="sim" required>
-              <span>Li e aceito a <a href="/politica-de-privacidade.html" target="_blank" rel="noopener">Política de Privacidade</a>.</span>
-            </label>
-            <input type="checkbox" name="botcheck" class="form-trap" tabindex="-1" autocomplete="off" aria-hidden="true">
-            <div class="form-foot">
-              <button class="button button-primary" type="submit">Entrar na lista de espera <span aria-hidden="true">↗</span></button>
-              <p class="form-status" role="status" aria-live="polite" data-form-status></p>
-            </div>
-          </form>
-          <div class="form-done" tabindex="-1" role="status">
-            <strong>Você está na lista!</strong>
-            <p>Avisamos assim que os planos forem abertos.</p>
-          </div>
         </div>
 
         <details class="more" id="comparar">
@@ -532,7 +504,7 @@
     </div>
   </footer>
 
-  <script src="med.js?v=5" defer></script>
+  <script src="med.js?v=6" defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6eb1d3464fc44dba87d9fbd7f056f14d"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
