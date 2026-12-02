@@ -18,6 +18,16 @@
   <meta property="og:description" content="Veja exatamente como o WISEIA Med protege as suas informações e as dos seus pacientes.">
   <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/sarabun-300-latin.woff2" crossorigin>
   <link rel="stylesheet" href="../med.css?v=1">
+<!-- Meta Pixel (WISEIA Med site) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1155394353535755');fbq('track','PageView');
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href]');if(!a)return;var h=a.href||'';
+if(h.indexOf('med.wiseia.com.br/assinar')>-1){fbq('track','Lead',{content_name:'assinar',content_category:(h.match(/plano=([a-z]+)/)||[])[1]||'assinar'});}
+else if(h.indexOf('wa.me/')>-1){fbq('track','Contact',{content_name:'whatsapp'});fbq('track','Lead',{content_name:'whatsapp'});}},true);
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1155394353535755&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel -->
 </head>
 <body>
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
